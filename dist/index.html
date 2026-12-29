@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#070e22">
+  <title>Emberfall · 返刃</title>
+  <link rel="stylesheet" href="game.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5V19Q8 17 12 20Q16 17 22 19V5Q16 3 12 6V20M5 9H8M5 13H8M16 9H19M16 13H19"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9H7L12 4V20L7 15H3ZM16 8Q20 12 16 16M19 5Q26 12 19 19"/></symbol>
+  <symbol id="mute" viewBox="0 0 24 24"><path d="M2 9H6L11 4V20L6 15H2ZM16 9L22 15M22 9L16 15"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></symbol>
+  <symbol id="shrink" viewBox="0 0 24 24"><path d="M9 3V9H3M21 9H15V3M15 21V15H21M3 15H9V21"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M6 4H9V20H6ZM15 4H18V20H15Z" fill="currentColor"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5L19 19M19 5L5 19"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 21V3M4 11L12 3L20 11"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 5H5V3H10V5H14V3H19V5H22V14H19V17H16V20H14V22H10V20H8V17H5V14H2Z"/></symbol>
+</svg>
+<main id="app" class="home">
+  <div class="landscape"></div>
+  <div class="motes" aria-hidden="true" id="motes"></div>
+  <header id="hud">
+    <div class="playerInfo ingame">
+      <span class="portrait"></span>
+      <div class="gauge">
+        <div id="hearts"></div>
+        <div id="fire"><span class="sprite flame"></span><div id="segments"></div><b data-t="boost"></b></div>
+      </div>
+    </div>
+    <div class="where ingame"><span id="chapter"></span><b id="area"></b><div id="route"></div></div>
+    <div class="scoring ingame">
+      <b id="points"></b><small id="combo"></small>
+    </div>
+    <nav>
+      <button data-click="lang" id="lang" data-t="lang" class="tool"></button>
+      <button data-click="audio" class="tool" id="audio"><svg><use href="#sound"/></svg></button>
+      <button data-click="full" class="tool" id="full"><svg><use href="#expand"/></svg></button>
+      <button data-click="pause" id="pause" class="tool ingame"><svg><use href="#pause"/></svg></button>
+    </nav>
+  </header>
+  <section id="welcome">
+    <div class="title-art">
+      <div class="sigil"><i></i><span class="sprite flame"></span><i></i></div>
+      <h1><img src="art/wordmark.svg" alt="Emberfall"></h1>
+      <div class="subtitle" data-t="title"></div>
+    </div>
+    <div class="menu">
+      <div class="difficulty" role="group">
+        <button data-click="level" data-id="0" data-t="easy"></button>
+        <button data-click="level" data-id="1" data-t="normal"></button>
+        <button data-click="level" data-id="2" data-t="hard"></button>
+      </div>
+      <button data-click="start" class="action primary"><span class="sprite blade"></span><span data-t="start"></span></button>
+      <button data-click="guide" class="action"><svg><use href="#book"/></svg><span data-t="guide"></span></button>
+    </div>
+    <div id="record" hidden></div>
+  </section>
+  <section id="battle" hidden>
+    <div id="field">
+      <canvas id="screen" width="1120" height="630" aria-label="Emberfall"></canvas>
+      <div id="boss" hidden><strong></strong><progress max="100"></progress></div>
+      <div id="banner" hidden></div>
+    </div>
+    <div class="status">
+      <div id="tip"></div>
+      <div id="keys"></div>
+    </div>
+    <div id="hand">
+      <div id="joystick"><div id="knob"></div></div>
+      <button id="shift"><span class="sprite gate"></span><span id="skill"></span></button>
+      <button id="throw"><span class="sprite blade"></span><span data-t="attack"></span></button>
+    </div>
+  </section>
+  <div id="loading" hidden data-t="loading"></div>
+  <dialog aria-labelledby="heading"><div id="inner"></div></dialog>
+  <div id="notice" role="status" hidden></div>
+</main>
+</body>
+</html>
