@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-2 -2 153 35" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fffde9"/><stop offset=".35" stop-color="#fff1ba"/>
+      <stop offset=".50" stop-color="#ffda82"/><stop offset=".51" stop-color="#f9b956"/>
+      <stop offset=".77" stop-color="#ffda79"/><stop offset="1" stop-color="#f09847"/>
+    </linearGradient>
+    <path id="e" d="M0 0H15V6H14V4H13V3H12V2H6V10H10V9H11V8H12V15H11V14H10V13H6V22H12V21H13V20H14V18H15V24H0V23H1V22H2V2H1V1H0Z"/>
+    <path id="l" d="M0 0H8V1H7V2H6V22H11V21H12V20H13V18H14V24H0V23H1V22H2V2H1V1H0Z"/>
+    <g id="logo" fill-rule="evenodd">
+      <use xlink:href="#e" transform="translate(0 0) scale(1 1.08)"/>
+      <path transform="translate(17 4)" d="M0 0H6V3H7V6H8V9H9V6H10V3H11V0H17V1H16V2H15V18H16V19H17V20H9V19H10V18H11V9H10V12H9V15H8V18H7V15H6V12H5V9H4V6H3V18H4V19H5V20H0V19H1V18H1V2H0Z"/>
+      <path transform="translate(36 4)" d="M0 0H12V1H13V2H14V8H13V9H12V10H13V11H14V18H13V19H12V20H0V19H1V18H2V2H1V1H0ZM6 2V9H9V8H10V3H9V2ZM6 11V18H9V17H10V12H9V11Z"/>
+      <use xlink:href="#e" transform="translate(52 4) scale(.86 .835)"/>
+      <path transform="translate(67 4)" d="M0 0H12V1H13V2H14V9H13V10H11V12H12V14H13V16H14V18H15V20H16V21H17V22H19V23H14V22H12V21H11V20H10V18H9V16H8V14H7V12H6V18H7V19H8V20H0V19H1V18H2V2H1V1H0ZM6 2V10H9V9H10V3H9V2Z"/>
+      <path transform="translate(84 4)" d="M0 0H14V6H13V4H12V3H11V2H6V9H9V8H10V7H11V13H10V12H9V11H6V18H7V19H8V20H1V19H2V2H1V1H0Z"/>
+      <path transform="translate(98 4)" d="M0 20V19H1V17H2V14H3V11H4V8H5V5H6V2H7V0H9V2H10V5H11V8H12V11H13V14H14V17H15V19H16V20H9V19H10V17H9V15H5V17H4V19H5V20ZM5 13H9V11H8V8H7V6H7V9H6V12H5Z"/>
+      <use xlink:href="#l" transform="translate(116 4) scale(.93 .835)"/>
+      <use xlink:href="#l" transform="translate(132 0) scale(1.12 1.08)"/>
+    </g>
+  </defs>
+  <use xlink:href="#logo" y="2" fill="#140d22" stroke="#100d20" stroke-width="3"/>
+  <use xlink:href="#logo" y="1.5" fill="#783438" stroke="#8b3e28" stroke-width="1.5"/>
+  <use xlink:href="#logo" y=".8" fill="#d77538" stroke="#e88740" stroke-width=".9"/>
+  <use xlink:href="#logo" fill="url(#metal)" stroke="#fff3b6" stroke-width=".2"/>
+</svg>
