@@ -1,0 +1,25 @@
+{
+  "name": "bth012-a2",
+  "version": "1.0.0",
+  "description": "Studentproject for assignment 2 in course BTH012",
+  "main": "dist/main.js",
+  "scripts": {
+    "watch": "vitest",
+    "test": "vitest run",
+    "lint": "eslint",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "bth012_a2"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitest/eslint-plugin": "^1.6.28",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "vitest": "^5.1.2"
+  },
+  "type": "module"
+}
